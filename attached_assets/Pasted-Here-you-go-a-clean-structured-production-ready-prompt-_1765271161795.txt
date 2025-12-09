@@ -1,0 +1,173 @@
+Here you go — a **clean, structured, production-ready prompt** you can **copy–paste directly into Replit AI**.
+No fluff. No filler. Only exactly what the coding agent needs to build your portfolio.
+
+---
+
+# ✅ **REPLIT CODING AGENT PROMPT (Copy–Paste Ready)**
+
+**TITLE:** Build a Gen-Z Dark Rave Portfolio for “Yuvraj”
+
+**TASK:**
+Build a fully custom animated personal portfolio using **Next.js (TypeScript)**, **Three.js**, and **Barba.js** with a **Gen-Z dark rave theme** (neon, glitch, noise textures, high-contrast typography, fluid animations).
+The portfolio must showcase **Yuvraj**’s information and have unique interactive elements.
+
+---
+
+## **🧩 TECHNOLOGY REQUIREMENTS**
+
+* Next.js (App Router)
+* TypeScript
+* TailwindCSS for styling
+* Three.js for 3D backgrounds/effects
+* Barba.js for page transitions
+* Framer-motion or GSAP for micro-animations
+* Fully responsive
+* Dark rave aesthetic (neon purple/cyan, grain, glow, noise, rave-tech typography)
+
+---
+
+## **🧍 PERSONAL INFORMATION TO INCLUDE**
+
+**Name:** Yuvraj
+**Role:** Web Developer
+**Email:** [yuvrajsingh4351@gmail.com](mailto:yuvrajsingh4351@gmail.com)
+**Contact No.:** 8709732464
+
+---
+
+## **📌 REQUIRED SECTIONS**
+
+1. **Hero Section**
+
+   * 3D rave-style background (Three.js noise field / particles / neon grid)
+   * Large glowing name “YUVRAJ”
+   * Subtitle: “Web Developer”
+   * Animated call-to-action buttons
+   * Cursor-reactive distortions, chromatic aberration effect
+
+2. **About Section**
+
+   * Short intro about Yuvraj (placeholder text you generate)
+   * Neon border card
+   * Smooth scroll + reveal animations
+
+3. **Skills Section**
+
+   * Skills grid with:
+
+     * HTML
+     * CSS
+     * JavaScript
+     * TypeScript
+     * React
+     * Next.js
+     * Node.js
+     * Three.js
+     * TailwindCSS
+   * Animated skill bars or glowing icons
+
+4. **Experience Section**
+
+   * Timeline with neon glowing lines + scroll transitions
+   * Placeholder experience items (structured)
+
+5. **Education Section**
+
+   * Clean animated timeline or cards
+   * Placeholder data
+
+6. **Projects Section**
+
+   * 3–6 project cards
+   * Hover 3D tilt
+   * Glitch image reveals
+   * Automatic filtering animation
+   * Each card links to a project page
+
+7. **Contact Section**
+
+   * Direct contact details
+   * Contact form (Name, Email, Message)
+   * Add rave UI (glowing fields, focus animations)
+
+---
+
+## **✨ ANIMATION REQUIREMENTS**
+
+* Page transitions using **Barba.js** (smooth fade/slide + glitch)
+* Component-level animations using **Framer Motion or GSAP**
+* Scroll-trigger animations
+* Neon glow effect, noise overlay, subtle scanlines
+* Three.js animated background on at least:
+
+  * Hero
+  * Projects (optional)
+
+---
+
+## **🎨 DESIGN GUIDELINES**
+
+* Gen-Z rave theme:
+
+  * Colors: #A020F0, #00FFFF, #FF00FF, deep black (#000), neon gradients
+  * Typography: wide, futuristic, bold
+  * Use static noise/gain overlay
+  * Glitch hover effects
+  * Blur glass layers
+  * Liquid/distortion transitions
+
+---
+
+## **📂 PROJECT STRUCTURE**
+
+Create a clean, modular structure:
+
+```
+app/
+  layout.tsx
+  page.tsx
+  about/
+  skills/
+  experience/
+  education/
+  projects/
+  contact/
+components/
+  Navbar.tsx
+  Footer.tsx
+  SectionWrapper.tsx
+  ThreeScene.tsx
+  AnimatedTitle.tsx
+  GlitchText.tsx
+styles/
+  globals.css
+  animations.css
+lib/
+  data.ts
+public/
+  textures/
+  noise.png
+  rave-effects/
+```
+
+---
+
+## **🎯 DELIVERABLE EXPECTATIONS**
+
+* Fully working Next.js project with all pages
+* Fully implemented transitions + animations
+* Three.js background integrated
+* Barba.js transitions working across pages
+* Theme consistent & visually rave-styled
+* Replace placeholder texts where needed
+* Clean, readable, modular TypeScript code
+* No filler comments or garbage boilerplate
+
+---
+
+If you want, I can also generate:
+🔥 **Custom text for all your sections**
+🔥 **Unique rave UI concepts**
+🔥 **Custom 3D effect ideas using Three.js**
+
+Just tell me!
